@@ -19,7 +19,8 @@
 
 @font-face {
   font-family: 'Lora';
-  src: url('/fonts/Lora-400.woff2') format('woff2'),
+  src:
+    url('/fonts/Lora-400.woff2') format('woff2'),
     url('/fonts/Lora-400.woff') format('woff');
   font-weight: 400;
   font-style: normal;
@@ -28,7 +29,8 @@
 
 @font-face {
   font-family: 'Lora';
-  src: url('/fonts/Lora-400i.woff2') format('woff2'),
+  src:
+    url('/fonts/Lora-400i.woff2') format('woff2'),
     url('/fonts/Lora-400i.woff') format('woff');
   font-weight: 400;
   font-style: italic;
@@ -37,7 +39,8 @@
 
 @font-face {
   font-family: 'Lora';
-  src: url('/fonts/Lora-600.woff2') format('woff2'),
+  src:
+    url('/fonts/Lora-600.woff2') format('woff2'),
     url('/fonts/Lora-600.woff') format('woff');
   font-weight: 600;
   font-style: normal;
@@ -46,7 +49,8 @@
 
 @font-face {
   font-family: 'Lora';
-  src: url('/fonts/Lora-700.woff2') format('woff2'),
+  src:
+    url('/fonts/Lora-700.woff2') format('woff2'),
     url('/fonts/Lora-700.woff') format('woff');
   font-weight: 700;
   font-style: normal;
@@ -153,8 +157,9 @@
     rgba(235, 142, 37, 0.2) 100%
   );
 
-  --toggle-gradient-colors: var(--color-orange-30a) 0%,
-    var(--color-orange-30a) 40%, var(--color-orange-50) 100%;
+  --toggle-gradient-colors:
+    var(--color-orange-30a) 0%, var(--color-orange-30a) 40%,
+    var(--color-orange-50) 100%;
 
   --toggle-gradient-color: linear-gradient(
     to bottom,
@@ -173,7 +178,8 @@
     var(--color-orange-50) 100%
   );
 
-  --cta-gradient-colors: var(--color-magenta-50) 0%, var(--color-magenta-50) 30%,
+  --cta-gradient-colors:
+    var(--color-magenta-50) 0%, var(--color-magenta-50) 30%,
     var(--color-magenta-70) 100%;
 
   --cta-gradient-color: linear-gradient(to bottom, var(--cta-gradient-colors));
@@ -230,7 +236,8 @@
     rgba(52, 83, 141, 0.6) 100%
   );
 
-  --toggle-gradient-colors: var(--color-blue-30) 0%, var(--color-blue-70a) 60%,
+  --toggle-gradient-colors:
+    var(--color-blue-30) 0%, var(--color-blue-70a) 60%,
     var(--color-blue-70a) 100%;
 
   --toggle-gradient-color: linear-gradient(
@@ -249,7 +256,8 @@
     var(--color-blue-50) 50%
   );
 
-  --cta-gradient-colors: var(--color-magenta-20) 0%, var(--color-magenta-20) 30%,
+  --cta-gradient-colors:
+    var(--color-magenta-20) 0%, var(--color-magenta-20) 30%,
     var(--color-magenta-50) 100%;
 
   --cta-gradient-color: linear-gradient(to bottom, var(--cta-gradient-colors));
@@ -432,6 +440,8 @@ table {
   border-collapse: collapse;
   border: 1px solid var(--text-color);
   margin: 1.5em 0;
+  display: block;
+  overflow-x: auto;
 }
 
 th,
@@ -440,13 +450,10 @@ td {
   border: 1px solid var(--text-color);
 }
 
-thead {
-  background: var(--background-gradient-color);
-}
-
 th {
+  background: var(--background-gradient-color);
   font-family: var(--serif-font);
-  font-weight: 700;
+  font-weight: 600;
   font-size: 2.1rem;
   text-align: left;
 }
