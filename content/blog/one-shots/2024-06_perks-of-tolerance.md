@@ -2,6 +2,7 @@
 title: The unsung perks of diplomatic open-mindedness
 description: What you stand to gain from giving differing views a fair shot and approaching disagreements with a spirit of curiosity and collaboration.
 date: 2024-06-05
+lastEdited: 2026-12-20
 permalink: /blog/the-unsung-perks-of-diplomatic-open-mindedness/
 related:
 - 2024-07_epistemic-barter
@@ -131,11 +132,12 @@ You might be interested in my post on what to consider when evaluating conceptua
 
 I've also published two posts on understanding and dealing with conflict more broadly. In [Why productive conflict resolution is so rare]({{ collections.posts | getURLByFileSlug('2023-07_empathy-bottleneck') }}), I explain what gets in the way of resolution. I then give tips on using Nonviolent Communication to avoid these pitfalls in [Resolving conflict through constructive empathic inquiry]({{ collections.posts | getURLByFileSlug('2023-10_constructive-empathic-inquiry') }}).
 
-Lastly, to qualify my usual nonviolent stance, the next post on my shortlist will address the limits of pacifism, the paradox of tolerance, and at what point I think force becomes warranted. I'll also add a link to it once it's done.
+Lastly, to qualify my usual nonviolent stance, the next post on my shortlist will address the limits of pacifism, the paradox of tolerance, and at what point I think force becomes warranted. I'll also add [a link to it](/blog/paradox-of-tolerance) once it's done.
 
 <details class="changelog">
   <summary>Changelog</summary>
 
+- **December 20, 2026**: I added a link to my post on the paradox of tolerance. I'll further rework the conclusion of the post later.
 - **July 1, 2024**: I added a link to my post on epistemic barter.
 
 </details>
