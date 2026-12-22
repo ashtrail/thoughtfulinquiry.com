@@ -1,8 +1,8 @@
 {% from 'card-link.njk' import cardLink %}
 
-{% macro postLink(post, isSmall = false) %}
-
-	{%- set metadata %}
+{#- Whitespace control keeps the output free of blank lines (see card-link.njk) #}
+{% macro postLink(post, isSmall = false) -%}
+	{%- set metadata -%}
 		<ul class="metadata-line">
 			<li class="metadata-item">
 				<span class="metadata-icon">📨</span>
@@ -14,21 +14,17 @@
 				<span class="metadata-icon">⏱️</span>
 				{{ post.content | wordCount | readTime }} min
 			</li>
-
 			{%- for tag in post.data.tags | filterTagList %}
 				<li class="tag">{{ tag }}</li>
 			{%- endfor %}
-
 		</ul>
-	{% endset %}
-
-	{{ cardLink(
+	{%- endset %}
+	{{- cardLink(
 			title = post.data.title,
 			description = post.data.description,
 			url = post.page.url,
 			metadataSlot = metadata,
 			isSmall = isSmall
 		)
-	}}
-
-{% endmacro %}
+	-}}
+{%- endmacro %}

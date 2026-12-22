@@ -1,4 +1,9 @@
 {# TODO: add an option for new tab (target blank) or not #}
+{#-
+	Whitespace control ({%- -%}) keeps the output free of blank lines,
+	so the macro can be used inside a <div> in markdown files
+	without markdown-it breaking the HTML block apart.
+#}
 {% macro cardLink(
 		title,
 		description,
@@ -8,36 +13,32 @@
 		isPrevious = false,
 		isNext = false
 	)
-%}
+-%}
 	<a class="card{{ ' small' if isSmall }}" href="{{ url }}" aria-label="{{ title }}">
-		{% if isPrevious %}
+		{%- if isPrevious %}
 			<div class="card-icon previous">
 				<svg width="40" height="40">
 					<use xlink:href="#lucide-previous"></use>
 				</svg>
 				<p>Previous</p>
 			</div>
-		{% endif %}
-
+		{%- endif %}
 		<article class="card-text">
 			<span class="card-title">
 				{{ title }}
 			</span>
-
-			{% if metadataSlot %} {{ metadataSlot | safe }} {% endif %}
-
+			{%- if metadataSlot %} {{ metadataSlot | safe }} {%- endif %}
 			<span class="card-description">
 				{{ description }}
 			</span>
 		</article>
-
-		{% if isNext %}
+		{%- if isNext %}
 			<div class="card-icon next">
 				<svg width="40" height="40">
 					<use xlink:href="#lucide-next"></use>
 				</svg>
 				<p>Next</p>
 			</div>
-		{% endif %}
+		{%- endif %}
 	</a>
-{% endmacro %}
+{%- endmacro %}
