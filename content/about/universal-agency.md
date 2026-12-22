@@ -1,6 +1,7 @@
 ---
 layout: page
 title: Universal Agency
+description: The core unifying conviction behind my writings.
 ---
 
 At heart, what is this blog about? What ideals is it driven by?

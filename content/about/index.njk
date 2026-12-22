@@ -7,6 +7,7 @@ eleventyNavigation:
 ---
 
 {% from 'card-link.njk' import cardLink %}
+{% from 'page-link.njk' import pageLink %}
 
 {{
   cardLink(
@@ -16,13 +17,7 @@ eleventyNavigation:
   )
 }}
 
-{{
-  cardLink(
-    title = 'About the Message',
-    description = 'The core unifying conviction behind my writings.',
-    url = 'universal-agency/'
-  )
-}}
+{{ pageLink(collections.all | getByURL('/about/universal-agency/'), title = 'About the Message') }}
 
 {{
   cardLink(

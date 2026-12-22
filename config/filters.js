@@ -38,8 +38,25 @@ const filterTagList = tags =>
     tag => ['all', 'nav', 'post', 'posts'].indexOf(tag) === -1
   )
 
-const getByURL = (collection, url) =>
-  (collection || []).find(item => item.page.url === url)
+// Throws instead of returning undefined, so a mistyped URL (or a missing
+// trailing slash) breaks the build instead of rendering an empty card
+const getByURL = (collection, url) => {
+  const item = (collection || []).find(item => item.page.url === url)
+  if (!item) {
+    throw new Error(
+      `getByURL: no page found at '${url}' (check the spelling and trailing slash)`
+    )
+  }
+  return item
+}
+
+// Throws with the given message if the value is missing (for use in macros)
+const required = (value, message = 'Required value is missing') => {
+  if (value === undefined || value === null) {
+    throw new Error(message)
+  }
+  return value
+}
 
 const getByFileSlug = (collection, fileSlug) =>
   (collection || []).find(item => item.page.fileSlug === fileSlug)
@@ -106,6 +123,7 @@ module.exports = {
   getAllTags,
   filterTagList,
   getByURL,
+  required,
   getByFileSlug,
   getURLByFileSlug,
   readTime,

@@ -1,0 +1,21 @@
+{% from 'card-link.njk' import cardLink %}
+
+{#-
+	Card link to any page, using the title and description from its frontmatter.
+	Pass title and/or description to override them.
+	Usage:
+		{{ pageLink(collections.all | getByURL('/maps/harmonious-dissent/')) }}
+		{{ pageLink(collections.all | getByURL('/maps/why/'), title = 'Why Maps?') }}
+	Fails the build if the page is missing, instead of rendering an empty card.
+	Whitespace control keeps the output free of blank lines (see card-link.njk).
+#}
+{% macro pageLink(item, title = null, description = null, isSmall = false) -%}
+	{%- set item = item | required('pageLink: the page passed in is missing (check the URL given to getByURL)') -%}
+	{{- cardLink(
+			title = title or item.data.title,
+			description = description or item.data.description,
+			url = item.page.url,
+			isSmall = isSmall
+		)
+	-}}
+{%- endmacro %}

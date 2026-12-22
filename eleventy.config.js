@@ -29,6 +29,7 @@ const {
   getAllTags,
   filterTagList,
   getByURL,
+  required,
   getByFileSlug,
   getURLByFileSlug,
   readTime,
@@ -110,6 +111,7 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addFilter('getAllTags', getAllTags)
   eleventyConfig.addFilter('filterTagList', filterTagList)
   eleventyConfig.addFilter('getByURL', getByURL)
+  eleventyConfig.addFilter('required', required)
   eleventyConfig.addFilter('getByFileSlug', getByFileSlug)
   eleventyConfig.addFilter('getURLByFileSlug', getURLByFileSlug)
   eleventyConfig.addFilter('readTime', readTime)
