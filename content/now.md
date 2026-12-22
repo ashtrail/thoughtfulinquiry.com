@@ -1,9 +1,6 @@
 ---
 layout: page
 title: Now
-eleventyNavigation:
-  key: Now
-  order: 3
 ---
 
 The now page serves as a monthly log of what I'm up to regarding the blog. It's a less fleeting medium than a message here and there on social media or an email newsletter+[I discovered the concept from [Maggie Appleton's digital garden](https://maggieappleton.com/now).].
