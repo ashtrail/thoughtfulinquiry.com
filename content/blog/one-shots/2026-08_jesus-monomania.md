@@ -8,6 +8,8 @@ related:
 - 2026-04_great-sieve
 - 2026-09_religion-is-superfluous
 - 2026-02_petty-wager
+maps:
+- belief-doubt-and-spirituality
 ---
 
 Christianity is the religion I'm best acquainted with, seeing as it's the one I was raised into, albeit a fairly unorthodox and liberal take on it. Since my teenhood, I've felt very conflicted about the whole thing.

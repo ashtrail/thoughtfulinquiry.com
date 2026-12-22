@@ -5,6 +5,8 @@ date: 2023-07-21
 lastEdited: 2026-04-25
 permalink: /blog/beginner-home-workout-routine-without-equipment/
 substackLink: https://thewishfulskeptic.substack.com/p/quick-free-easy-exercise-routine
+maps:
+- inner-work-responsibility-and-growth
 ---
 
 <details open>

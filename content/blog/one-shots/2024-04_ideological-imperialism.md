@@ -7,6 +7,8 @@ related:
 - 2024-07_epistemic-barter
 - 2023-07_empathy-bottleneck
 - 2026-05_values-vs-cliques
+maps:
+- harmonious-dissent
 ---
 
 > You and whose army?<br>

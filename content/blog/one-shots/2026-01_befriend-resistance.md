@@ -8,6 +8,8 @@ related:
 - 2025-11_familiarity-breeds-headway
 - 2024-06_perks-of-tolerance
 - 2023-07_exercise-routine
+maps:
+- inner-work-responsibility-and-growth
 ---
 
 It's pretty common for negative feelings and thoughts to get in the way of our goals, for example, making progress on a personal project (e.g. writing a novel), taking action (e.g. moving to another city), or confessing something scary (e.g. asking someone out). As soon as we start considering concrete action, we get flooded with fear, anxiety, doubts, and uncertainty. These unruly thoughts and feelings can also sometimes obstruct relaxation, focus, and sleep.

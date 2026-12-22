@@ -78,6 +78,33 @@ layout: base
 			</li>
 		</ul>
 
+		{#-
+			Map links: `maps` in the post's frontmatter lists map ids, i.e. the map URL
+			without the /maps/ prefix or slashes (e.g. belief-doubt-and-spirituality or
+			belief-doubt-and-spirituality/contentions-with-christianity), in display order.
+			An unknown id fails the build (see the getByURL filter).
+		#}
+		{% if maps and maps | length > 0 %}
+			{#- The icon sits outside the list so wrapped pills align under the first one #}
+			<div class="map-line">
+				<span class="map-icon tooltip" aria-hidden="true">
+					🧭
+					<span class="tooltip-text">Maps</span>
+				</span>
+				<ul class="map-links" aria-label="Maps">
+					{%- for mapId in maps %}
+						{%- set mapUrl = '/maps/' + (mapId | replace(r/^\/+|\/+$/g, '')) + '/' %}
+						{%- set mapPage = collections.all | getByURL(mapUrl) %}
+						<li>
+							<a class="map-link" href="{{ mapPage.page.url }}">
+								{{ mapPage.data.title }}
+							</a>
+						</li>
+					{%- endfor %}
+				</ul>
+			</div>
+		{% endif %}
+
 		{% set postTags = tags | filterTagList %}
 		{% if postTags | length > 0 %}
 			<div class="tag-line">

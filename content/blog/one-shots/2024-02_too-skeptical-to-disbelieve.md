@@ -3,6 +3,8 @@ title: 'Too skeptical to disbelieve'
 description: "On the potentially counterintuitive relationship between belief and skepticism."
 date: 2024-02-04
 permalink: /blog/too-skeptical-to-disbelieve/
+maps:
+- belief-doubt-and-spirituality
 ---
 
 A couple years ago, I was sharing how transformative the *Conversations With God*^[I mean, you know, with a name like that, you just gotta read the damn book. Either you're about to get your ass enlightened or you'll be treated to the top-notch entertainment of witnessing the magnitude of the author's balls and how well and long he'll manage to upkeep the scam. That's a win-win if there ever was one.] trilogy by Neale Donald Walsch^[Well ...and God, presumably, or at least allegedly.] had been in my life with a fellow overthinker. During the course of discussing them, the latter informed me that, as it happens, he had read it too (at least the first book if memory serves me right). Having said that, "he didn't believe it because [he] was too skeptical." Something about that sentence didn't sit quite right with me. My schizoid crackpot sense was tingling.

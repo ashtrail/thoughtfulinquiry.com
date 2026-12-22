@@ -8,6 +8,8 @@ related:
 - 2024-04_ideological-imperialism
 - 2026-09_religion-is-superfluous
 - 2024-07_epistemic-barter
+maps:
+- inner-work-responsibility-and-growth
 ---
 
 Many people vocally stake their identity on proclaimed values. Some build their brands, careers, and communities upon the stated mission of promoting, spreading, and sometimes even enforcing them. And yet, it's no secret that hypocrisy is a blight upon ideologies, especially those concerned with the regulation of human behavior, chief among them religions and political movements.

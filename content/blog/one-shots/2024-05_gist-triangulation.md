@@ -8,6 +8,8 @@ related:
 - 2024-06_perks-of-tolerance
 - 2024-07_epistemic-barter
 - 2023-07_empathy-bottleneck
+maps:
+- harmonious-dissent
 ---
 
 > Listening is the first step in making people feel valued. Mindful listening allows us to do more than take in peoples words; it helps us better understand the how and why of their views.

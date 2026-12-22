@@ -757,6 +757,50 @@ footer {
   display: none;
 }
 
+/* Two columns: the icon, then the pills, which wrap under the first pill */
+.map-line {
+  display: flex;
+  /* the icon lines up with the first text row of pills combined with .map-icon's top */
+  align-items: flex-start;
+  gap: 0.75em;
+  margin: 1em 0 0 0;
+  color: var(--subtitle-color);
+  font-weight: 500;
+  font-size: 1.6rem;
+}
+
+.map-links {
+  list-style-type: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75em;
+  padding: 0;
+  margin: 0;
+  min-width: 0;
+}
+
+.map-icon {
+  flex: none; /* never shrinks or wraps */
+  top: 1.25rem;
+  font-size: 2.25rem;
+}
+
+/* The pill styling sits on the <a> so the whole pill is clickable */
+.map-link {
+  display: inline-block;
+  background: var(--toggle-gradient-color);
+  padding: 0.5em 0.75em;
+  border-radius: 12px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  font-weight: 500;
+  color: var(--text-color);
+}
+
+.map-link:hover {
+  background: var(--reversed-toggle-gradient-color);
+  color: var(--link-hover-color);
+}
+
 @media (min-width: 605px) {
   .metadata-divider {
     display: block;

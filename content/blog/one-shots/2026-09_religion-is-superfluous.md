@@ -8,6 +8,8 @@ related:
 - 2026-05_values-vs-cliques
 - 2024-04_ideological-imperialism
 - 2026-04_great-sieve
+maps:
+- belief-doubt-and-spirituality
 ---
 
 Christianity is the religion I'm best acquainted with, seeing as it's the one I was raised into, albeit a fairly unorthodox and liberal take on it. Since my teenhood, I've felt very conflicted about the whole thing.

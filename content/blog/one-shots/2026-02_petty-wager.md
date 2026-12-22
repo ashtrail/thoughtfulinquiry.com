@@ -8,6 +8,8 @@ related:
 - 2026-04_great-sieve
 - 2024-07_epistemic-barter
 - 2024-03_what-it-can-spark
+maps:
+- belief-doubt-and-spirituality
 ---
 
 You're probably already acquainted with [Pascal's wager](https://en.wikipedia.org/wiki/Pascal's_wager), but here's a new one you likely haven't heard of before. Introducing its sillier cousin: Petty's wager.

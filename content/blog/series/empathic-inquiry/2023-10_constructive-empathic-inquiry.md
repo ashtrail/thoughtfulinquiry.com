@@ -5,6 +5,8 @@ date: 2023-10-28
 lastEdited: 2024-10-08
 seriesName: empathic-inquiry
 permalink: /blog/empathic-inquiry/2/conflict-resolution-for-beginners-with-nonviolent-communication/
+maps:
+- harmonious-dissent
 ---
 
 *[NVC]: Nonviolent Communication

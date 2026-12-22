@@ -8,6 +8,8 @@ related:
 - 2026-10_game-theory-cooperation
 - 2026-11_punitive-justice
 - 2024-04_ideological-imperialism
+maps:
+- harmonious-dissent
 ---
 
 I want to live in a world that allows everyone to fairly pursue their own most authentic path to fulfillment. In order to do so, it must tolerate dissent and diversity and foster harmonious coexistence among individuals regardless of their differences.

@@ -5,6 +5,8 @@ date: 2023-07-02
 lastEdited: 2023-07-10
 seriesName: empathic-inquiry
 permalink: /blog/empathic-inquiry/1/why-productive-conflict-resolution-is-so-rare/
+maps:
+- harmonious-dissent
 ---
 
 Have you noticed a disconcerting trend with most conflicts in your life? A nagging yet nebulous feeling of uneasiness surrounding them? A general dearth of insight regarding the ins and outs of why and how they occurred. A disappointment with a majority of their half-baked resolutions, which seem to amount more to sweeping most contentions under the rug and tacitly agreeing to feigned forgetfulness than actual closure?

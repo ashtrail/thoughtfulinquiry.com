@@ -8,6 +8,8 @@ related:
 - 2026-10_game-theory-cooperation
 - 2024-09_apologize-dont-ask-for-forgiveness
 - 2026-12_paradox-of-tolerance
+maps:
+- harmonious-dissent
 ---
 
 Since so many people seem to endorse punitive justice as a principle, you'd be tempted to assume there must be some form of legitimate logic behind it, but is that true? Why must every single wrongdoing be repaid in kind? Why must rehabilitation be measured in blood, deprivation, and humiliation rather than accountability, mending, and growth?

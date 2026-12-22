@@ -8,6 +8,8 @@ related:
 - 2025-12_stop-saying-get-out-comfort-zone
 - 2026-06_trustworthiness
 - 2024-09_apologize-dont-ask-for-forgiveness
+maps:
+- inner-work-responsibility-and-growth
 ---
 
 How do you help out someone who has been struggling badly for a long time and is increasingly losing hope?

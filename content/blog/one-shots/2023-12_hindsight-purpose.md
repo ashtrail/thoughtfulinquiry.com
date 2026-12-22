@@ -7,6 +7,8 @@ related:
 - 2024-03_what-it-can-spark
 - 2025-11_child-vs-adult-mentality
 - 2026-02_petty-wager
+maps:
+- belief-doubt-and-spirituality
 ---
 
 > Life can only be understood by looking backward; but it must be lived looking forward.

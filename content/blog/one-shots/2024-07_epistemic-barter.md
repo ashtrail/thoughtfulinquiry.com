@@ -7,6 +7,8 @@ related:
 - 2024-06_perks-of-tolerance
 - 2024-04_ideological-imperialism
 - 2024-05_gist-triangulation
+maps:
+- harmonious-dissent
 ---
 
 Have you grown tired of how debates typically tend to play out? I know I have. There's no love lost between me and protracted, unproductive, unpleasant, and frustrating disputes that don't lead to any changes of mind when they don't further polarize every person involved.

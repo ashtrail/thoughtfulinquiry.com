@@ -8,6 +8,8 @@ related:
 - 2026-01_befriend-resistance
 - 2023-07_exercise-routine
 - 2025-11_child-vs-adult-mentality
+maps:
+- inner-work-responsibility-and-growth
 ---
 
 Making progress on tasks that feel deeply daunting and repellent is arduous. Most attempts prove to be exercises in futility, protracted bouts of unproductive and agonizing procrastination. Occasionally, however, we manage to find a way to push through and get the momentum rolling.

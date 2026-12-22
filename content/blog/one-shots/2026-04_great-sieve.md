@@ -8,6 +8,8 @@ related:
 - 2026-08_jesus-monomania
 - 2026-11_punitive-justice
 - 2026-02_petty-wager
+maps:
+- belief-doubt-and-spirituality
 ---
 
 Christianity is the religion I'm best acquainted with, seeing as it's the one I was raised into, albeit a fairly unorthodox and liberal take on it. Since my teenhood, I've felt very conflicted about the whole thing.

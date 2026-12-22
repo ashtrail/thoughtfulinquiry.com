@@ -8,6 +8,8 @@ related:
 - 2024-06_perks-of-tolerance
 - 2024-07_epistemic-barter
 - 2023-12_hindsight-purpose
+maps:
+- belief-doubt-and-spirituality
 ---
 
 > All models are wrong, some are useful.

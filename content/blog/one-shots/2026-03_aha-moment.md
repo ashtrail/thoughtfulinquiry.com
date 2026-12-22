@@ -7,6 +7,8 @@ substackLink: https://thewishfulskeptic.substack.com/p/can-we-please-stop-saying
 related:
 - 2025-12_stop-saying-get-out-comfort-zone
 - 2024-09_apologize-dont-ask-for-forgiveness
+maps:
+- semantic-squabbles
 ---
 
 I'd like to petition in favor of pruning the expression *"aha" moment* from our shared vernacular.

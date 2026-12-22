@@ -8,6 +8,8 @@ related:
 - 2025-11_familiarity-breeds-headway
 - 2024-09_apologize-dont-ask-for-forgiveness
 - 2026-06_trustworthiness
+maps:
+- inner-work-responsibility-and-growth
 ---
 
 ## Adulthood, where art thou?
